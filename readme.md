@@ -1,4 +1,4 @@
-# Game Backend Assignment
+# Game Backend Service
 
 A RESTful backend service for mobile game that handles player management, progress tracking, score submission, and leaderboard functionality.
 
